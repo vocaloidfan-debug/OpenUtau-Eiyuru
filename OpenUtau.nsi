@@ -3,8 +3,8 @@
 ManifestDPIAware true
 
 ; HM NIS Edit Wizard helper defines
-!define PRODUCT_NAME "OpenUtau"
-!define PRODUCT_PUBLISHER "stakira"
+!define PRODUCT_NAME "OpenUtau Eiyuru"
+!define PRODUCT_PUBLISHER "Eiyuru-P"
 !define PRODUCT_WEB_SITE "https://www.openutau.com"
 !define PRODUCT_UNINST_KEY "Software\Microsoft\Windows\CurrentVersion\Uninstall\${PRODUCT_NAME}"
 !define PRODUCT_UNINST_ROOT_KEY "HKLM"
@@ -14,7 +14,7 @@ ManifestDPIAware true
 
 ; MUI Settings
 !define MUI_ABORTWARNING
-!define MUI_ICON "OpenUtau\Assets\open-utau.ico"
+!define MUI_ICON "OpenUtauEiyuru\Assets\open-utau.ico"
 !define MUI_UNICON "${NSISDIR}\Contrib\Graphics\Icons\modern-uninstall.ico"
 
 ; Language Selection Dialog Settings
@@ -29,7 +29,7 @@ ManifestDPIAware true
 ; Instfiles page
 !insertmacro MUI_PAGE_INSTFILES
 ; Finish page
-!define MUI_FINISHPAGE_RUN "$INSTDIR\OpenUtau.exe"
+!define MUI_FINISHPAGE_RUN "$INSTDIR\OpenUtauEiyuru.exe"
 !insertmacro MUI_PAGE_FINISH
 
 ; Uninstaller pages
@@ -63,8 +63,8 @@ Section "MainSection" SEC01
 SectionEnd
 
 Section -AdditionalIcons
-  CreateShortCut "$SMPROGRAMS\OpenUtau.lnk" "$INSTDIR\OpenUtau.exe"
-  CreateShortCut "$DESKTOP\OpenUtau.lnk" "$INSTDIR\OpenUtau.exe"
+  CreateShortCut "$SMPROGRAMS\OpenUtauEiyuru.lnk" "$INSTDIR\OpenUtau.exe"
+  CreateShortCut "$DESKTOP\OpenUtauEiyuru.lnk" "$INSTDIR\OpenUtau.exe"
 SectionEnd
 
 Section -Post
